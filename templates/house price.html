@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>House Price Prediction</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-image: url("https://th.bing.com/th/id/R.d5c5f2246919265f53e6f56f80071dd3?rik=Q7O1od8exJDnbQ&riu=http%3a%2f%2fcdn.wallpapersafari.com%2f37%2f82%2fBI78kU.jpg&ehk=yP98fVqkFdzsxnJdZ17FmIQKByMdglW%2bEUXxXB7Mf6o%3d&risl=&pid=ImgRaw&r=0");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 100vh;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.9);
+            width: 400px;
+            margin: 60px auto;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0px 10px 25px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+
+        label {
+            font-weight: bold;
+            color: #34495e;
+        }
+
+        input[type="number"] {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+
+        input[type="submit"] {
+            width: 100%;
+            padding: 10px;
+            background-color: #27ae60;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #1e8449;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>🏠 House Price Prediction</h1>
+
+    <form method="POST">
+        <label>Enter size (sqft):</label>
+        <input type="number" name="area" required>
+
+        <br><br>
+
+        <label>Enter number of bedrooms:</label>
+        <input type="number" name="bedrooms" required>
+
+        <br><br>
+
+        <label>Enter number of bathrooms:</label>
+        <input type="number" name="bathrooms" required>
+
+        <br><br>
+
+        <label>Enter age of house (years):</label>
+        <input type="number" name="age" required>
+
+        <br><br>
+
+        <label>Enter distance to city (km):</label>
+        <input type="number" name="distance" required>
+
+        <input type="submit" value="Predict House Price">
+    </form><h1>predict</h1>>
+</div>
+
+</body>
+</html>
